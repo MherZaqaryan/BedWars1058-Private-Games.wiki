@@ -5,7 +5,7 @@
     with their friends! On this page, you will get acquainted with the addon installation and usage!
   </p>
 </div>
-[Polymart](https://discord.gg/HjbFGqX8Qn)
+
 Polymart: Soon!<br>
 Discord: https://discord.gg/HjbFGqX8Qn<br>
 Donate: https://paypal.me/mherzaqaryan
