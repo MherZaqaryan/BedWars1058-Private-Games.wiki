@@ -1,1 +1,1 @@
-For additional support please join to my [Discord](https://discord.gg/HjbFGqX8Qn) server! And also consider [Donating](https://paypal.me/mherzaqaryan)!
+For additional support please join my [Discord](https://discord.gg/HjbFGqX8Qn) server! And also consider [Donating](https://paypal.me/mherzaqaryan) for more features!
