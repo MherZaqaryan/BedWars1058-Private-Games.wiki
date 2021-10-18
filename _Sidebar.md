@@ -1,12 +1,12 @@
 ### Introduction
 * [Main](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki)
 * [Features](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/Features)
-* [Frequently Asked Questions](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/FAQ)
-* [Terms of Service](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/TOS)
+* [Frequently Asked Questions](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/Frequently-Asked-Questions)
+* [Terms of Service](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/Terms-Of-Service)
 ### Setup
-* [Multiarena Installation]()
-* [Bungee Installation]()
+* [Multi-arena Installation](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/Multiarena-Setup)
+* [Bungee Installation](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/Bungee-Setup)
 * [Main Commands](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/Commands)
 ### Configuration
-* [Main Config]()
-* [Messages Config]()
+* [Main Config](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/Main-Config)
+* [Messages Config](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/Messages-Config)
