@@ -6,6 +6,6 @@
   </p>
 </div>
 
-Polymart: Soon!<br>
+Polymart: Will be available on 22.10.2021<br>
 Discord: https://discord.gg/HjbFGqX8Qn<br>
 Donate: https://paypal.me/mherzaqaryan
