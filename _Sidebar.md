@@ -10,6 +10,6 @@
 ### Configuration
 * [Main Config](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/Main-Config)
 * [Messages Config](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/Messages-Config)
-### API
+### Developer API
 * [API for Developers](https://github.com/MherZaqaryan/BedWars1058-PrivateGames-Documentation/wiki/API)
 
