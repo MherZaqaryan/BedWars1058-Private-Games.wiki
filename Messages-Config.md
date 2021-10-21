@@ -1,5 +1,4 @@
 ```YAML
-addons:
   private-games:
     cmd-admin-no-permission: '&cYou must be admin or higher to use this command.'
     cmd-private-no-permission: |-
@@ -208,18 +207,6 @@ addons:
             - '{status}'
           go-back:
             display-name: '&aGo Back'
-          one-normal:
-            display-name: '&a1x - Normal'
-            lore:
-            - '{status}'
-          two-faster:
-            display-name: '&a2x - Faster'
-            lore:
-            - '{status}'
-          four-faster:
-            display-name: '&a4x - Faster'
-            lore:
-            - '{status}'
     game-settings-item:
       display-name: '&aPrivate Game Settings &7(Right Click)'
       lore:
@@ -250,7 +237,4 @@ addons:
     meaning-normal-time: 1x - Normal
     meaning-double-faster: 2x - Faster
     meaning-quadruple-faster: 4x - Faster
-    meaning-one-normal: 1x - Normal
-    meaning-two-faster: 2x - Faster
-    meaning-four-faster: 4x - Faster
 ```
