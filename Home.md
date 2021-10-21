@@ -6,6 +6,6 @@
   </p>
 </div>
 
-Polymart: Will be available on 22.10.2021<br>
+Polymart: https://polymart.org/resource/bedwars1058-private-games-addon.1620<br>
 Discord: https://discord.gg/HjbFGqX8Qn<br>
 Donate: https://paypal.me/mherzaqaryan
