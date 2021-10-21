@@ -5,6 +5,7 @@
 * You can 100% edit the GUI menus.
 * Working with BedWarsProxy and BedWars1058.
 * You can use MySQL and SQLite databases.
+* Per-player language supported.
 
 ### Modifiers:
 * One Hit, One Kill
